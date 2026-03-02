@@ -2,6 +2,6 @@ node_modules
 
 git init
 git add .
-git commit -m "first commit"
+git commit -m "done sir"
 git remote add origin https://github.com/prince0538/classwork.git
 git push -u origin main
